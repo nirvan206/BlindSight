@@ -1,0 +1,29 @@
+# Virtual environment — never push this (1 GB+)
+.venv/
+venv/
+env/
+
+# YOLO model weights — auto-downloads on first run
+models/*.pt
+models/*.onnx
+
+# Piper TTS voice files — large binaries
+tts/*.onnx
+tts/*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ultralytics run outputs
+runs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

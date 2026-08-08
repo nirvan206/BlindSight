@@ -1,0 +1,14 @@
+# ── Core vision ──────────────────────────────────────────────────────────────
+ultralytics==8.3.169          # YOLOv8 (includes torch CPU wheels)
+opencv-python==4.11.0.86      # camera capture + display
+
+# ── OCR ───────────────────────────────────────────────────────────────────────
+easyocr==1.7.2                # offline OCR, en support out of the box
+
+# ── TTS ───────────────────────────────────────────────────────────────────────
+# piper-tts has no Windows wheel (piper-phonemize is Linux-only).
+# pyttsx3 wraps Windows SAPI — fully offline, zero C deps, fast enough for narration.
+pyttsx3==2.98                 # offline TTS via Windows SAPI
+
+# ── Utility ───────────────────────────────────────────────────────────────────
+numpy>=2.0.0                  # array ops — open range so pip picks a cp314 wheel
