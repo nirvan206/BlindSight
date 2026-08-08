@@ -120,13 +120,3 @@ Get-ChildItem -Recurse -Path ".venv\" -Include "*.dll","*.pyd" | Unblock-File
 
 **No sound**  
 → Check Windows volume. pyttsx3 uses the default audio output device.
-
----
-
-## Roadmap
-
-- [ ] Android app (TFLite + Kotlin)
-- [ ] Hindi OCR support  
-- [ ] Fine-tuned YOLO for Indian hazards (manholes, broken tiles, auto-rickshaws)
-- [ ] Haptic proximity feedback
-- [ ] Crowdsourced hazard mapping
